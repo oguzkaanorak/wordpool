@@ -40,8 +40,7 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 20px;
-  margin-top: -6vh;
+  padding: 80px 20px 20px; /* üstteki butonlarla çakışmasın */
 }
 .search-box {
   display: flex;
