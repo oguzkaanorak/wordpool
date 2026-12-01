@@ -11,7 +11,7 @@
   --text: #3c3c3c;
   --muted: #777;
   --border: #e5e5e5;
-  --bg: #f7f7f7;
+  --bg: #f2faea;
 }
 
 * { box-sizing: border-box; }
@@ -323,13 +323,56 @@ mark { background: #fff3b0; padding: 0 3px; border-radius: 4px; font-style: norm
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+/* ===== Yeşil tema ===== */
+.logo { display: inline-flex; align-items: center; }
+.logo-icon {
+  margin-right: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* Ana sayfa: yeşil zemin, büyük W ikonu */
+#view-search { background: linear-gradient(180deg, #61d40a 0%, var(--green) 55%, #4fb802 100%); min-height: 100vh; }
+#view-search .logo { color: #fff; }
+#view-search .logo span { color: var(--green-light); }
+.app-icon {
+  width: 112px;
+  height: 112px;
+  border-radius: 28px;
+  box-shadow: 0 6px 0 var(--green-dark), 0 12px 24px rgba(0, 0, 0, 0.18);
+  margin-bottom: 18px;
+}
+.logo-big { margin-bottom: 24px; text-shadow: 0 3px 0 var(--green-dark); }
+#view-search .search-box input { border-color: transparent; border-bottom-color: var(--green-dark); }
+#view-search .search-box input:focus { border-color: #fff; border-bottom-color: var(--green-dark); }
+#view-search .search-box .btn { background: var(--green-dark); border-color: #3a8a00; }
+#view-search .status { color: #fff; }
+#view-search .status.error { color: #fff; background: rgba(234, 43, 43, 0.85); padding: 6px 14px; border-radius: 10px; }
+
+/* Üst butonlar: beyaz zemin, yeşil yazı */
+.home-nav .btn, .top-nav .btn {
+  background: #fff;
+  color: var(--green-dark);
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+/* İç sayfaların üst çubuğu yeşil */
+.cards-top { background: var(--green); border-bottom: 4px solid var(--green-dark); }
+.cards-top .logo { color: #fff; }
+.cards-top .logo span { color: var(--green-light); }
+.cards-top .search-box input { border-color: transparent; border-bottom-color: var(--green-dark); }
+.cards-top .search-box .btn { background: var(--green-dark); border-color: #3a8a00; }
+
 @media (max-width: 560px) {
   .home-nav { top: 12px; right: 12px; }
   .home-nav .btn { font-size: 0.8rem; padding: 8px 12px; }
   .top-nav { margin-left: 0; justify-content: center; }
   .logo-big { font-size: 2.6rem; }
   .cards-top { flex-direction: column; align-items: stretch; }
-  .cards-top .logo { text-align: center; }
+  .cards-top .logo { justify-content: center; }
+  .app-icon { width: 92px; height: 92px; border-radius: 24px; }
   .search-box-small { max-width: none; }
   .options { grid-template-columns: 1fr; }
   .search-box .btn { padding: 0 18px; }

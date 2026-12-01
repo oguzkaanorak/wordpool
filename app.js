@@ -621,3 +621,8 @@ $("pool-list").addEventListener("click", (e) => {
 });
 
 route();
+
+// Uygulama gibi çalışma (ana ekran + çevrimdışı açılış)
+if ("serviceWorker" in navigator && location.protocol !== "file:") {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
