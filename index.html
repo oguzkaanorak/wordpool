@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordPool</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ANA SAYFA: sadece arama -->
+  <section id="view-search" class="view">
+    <nav class="home-nav">
+      <a href="#pratik" class="btn btn-green">Pratik yap</a>
+      <a href="#havuz" class="btn btn-blue">Kelime Havuzu</a>
+    </nav>
+    <div class="search-wrap">
+      <div class="logo logo-big">Word<span>Pool</span></div>
+      <form id="search-form" class="search-box">
+        <input id="q" placeholder="Bilmediğin İngilizce kelimeyi yaz..." autocomplete="off" spellcheck="false" />
+        <button class="btn btn-green" type="submit">Ekle</button>
+      </form>
+      <p id="search-status" class="status"></p>
+    </div>
+  </section>
+
+  <!-- KARTLAR -->
+  <section id="view-cards" class="view">
+    <header class="cards-top">
+      <a href="#" class="logo">Word<span>Pool</span></a>
+      <nav class="top-nav">
+        <a href="#pratik" class="btn btn-green">Pratik yap</a>
+        <a href="#havuz" class="btn btn-blue">Kelime Havuzu</a>
+      </nav>
+      <form id="mini-form" class="search-box search-box-small">
+        <input id="q2" placeholder="Yeni kelime ekle..." autocomplete="off" spellcheck="false" />
+        <button class="btn btn-green" type="submit">Ekle</button>
+      </form>
+    </header>
+    <p id="cards-status" class="status center"></p>
+    <main id="cards"></main>
+    <footer class="cards-footer">
+      <span id="count"></span>
+      <button id="btn-export" class="link-btn">Yedekle</button>
+      <label class="link-btn">Yedekten yükle<input id="in-import" type="file" accept=".json" hidden /></label>
+    </footer>
+  </section>
+
+  <!-- PRATİK -->
+  <section id="view-practice" class="view">
+    <header class="cards-top">
+      <a href="#" class="logo">Word<span>Pool</span></a>
+      <nav class="top-nav">
+        <a href="#havuz" class="btn btn-blue">Kelime Havuzu</a>
+      </nav>
+    </header>
+    <main id="practice" class="narrow"></main>
+  </section>
+
+  <!-- KELİME HAVUZU -->
+  <section id="view-pool" class="view">
+    <header class="cards-top">
+      <a href="#" class="logo">Word<span>Pool</span></a>
+      <nav class="top-nav">
+        <a href="#pratik" class="btn btn-green">Pratik yap</a>
+      </nav>
+    </header>
+    <main class="narrow">
+      <div class="card">
+        <div class="pool-head">
+          <h2>Kelime Havuzu <span id="pool-count" class="pool-count"></span></h2>
+          <input id="pool-search" placeholder="Ara..." autocomplete="off" />
+        </div>
+        <div id="pool-list"></div>
+      </div>
+    </main>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
